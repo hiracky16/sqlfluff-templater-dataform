@@ -21,7 +21,7 @@ keywords = [
     "dataform",
 ]
 dependencies = [
-    "sqlfluff==4.3.0"
+    "sqlfluff==4.5.0"
 ]
 
 [dependency-groups]
